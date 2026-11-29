@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-11-29-semanal",
+   "date": "2026-11-29",
+   "edition": "semanal",
+   "headline": "La semana en 10 historias: España vota el 29-N, Netanyahu cede el primer turno y la IA marca los mercados",
+   "coverUrl": "https://static.eldiario.es/clip/c1e87e8b-c17c-4bca-a7f9-1ea7557df7c4_16-9-discover-aspect-ratio_default_0.jpg",
+   "createdAt": "2026-11-29T07:50:23Z"
+  },
+  {
    "id": "2026-11-28-diaria",
    "date": "2026-11-28",
    "edition": "diaria",
