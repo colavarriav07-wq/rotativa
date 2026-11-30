@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-11-30-diaria",
+   "date": "2026-11-30",
+   "edition": "diaria",
+   "headline": "La derecha gana en España y Vox entrará en el Gobierno; Huang, ante el Congreso de EE. UU.",
+   "coverUrl": "https://static.eldiario.es/clip/2e5c9ddd-2d7d-4848-8cc5-d20b29ee0054_16-9-discover-aspect-ratio_default_0.jpg",
+   "createdAt": "2026-11-30T07:50:44Z"
+  },
+  {
    "id": "2026-11-29-semanal",
    "date": "2026-11-29",
    "edition": "semanal",
