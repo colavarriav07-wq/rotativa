@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-01-diaria",
+   "date": "2026-12-01",
+   "edition": "diaria",
+   "headline": "Sánchez deja el PSOE, Kim llega a Pekín y Estonia cierra la frontera con Rusia",
+   "coverUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/01/monterossss-RBZX43JGFDlgUCoFnlt83FL-1200x840@diario_abc.jpg",
+   "createdAt": "2026-12-01T07:50:28Z"
+  },
+  {
    "id": "2026-11-30-diaria",
    "date": "2026-11-30",
    "edition": "diaria",
