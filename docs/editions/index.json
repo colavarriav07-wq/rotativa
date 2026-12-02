@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-02-diaria",
+   "date": "2026-12-02",
+   "edition": "diaria",
+   "headline": "Muere Warren Buffett a los 96 años y España arranca el relevo político tras el 29-N",
+   "coverUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2024/08/06/17229551456249.jpg",
+   "createdAt": "2026-12-02T07:50:59Z"
+  },
+  {
    "id": "2026-12-01-diaria",
    "date": "2026-12-01",
    "edition": "diaria",
