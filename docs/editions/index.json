@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-03-diaria",
+   "date": "2026-12-03",
+   "edition": "diaria",
+   "headline": "Sánchez, en manos de Anticorrupción; Huang, ante el Senado; Rusia golpea Kiev y su embajada alemana",
+   "coverUrl": "https://static.eldiario.es/clip/14c49b4f-8c78-47dc-ae83-8667352b9697_16-9-discover-aspect-ratio_default_0.jpg",
+   "createdAt": "2026-12-03T07:50:58Z"
+  },
+  {
    "id": "2026-12-02-diaria",
    "date": "2026-12-02",
    "edition": "diaria",
