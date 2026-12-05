@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-05-diaria",
+   "date": "2026-12-05",
+   "edition": "diaria",
+   "headline": "Un F-16 de EE. UU. cae junto a Ormuz y Nvidia retrasa sus cuentas por el caso Huang",
+   "coverUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964322823174.jpg",
+   "createdAt": "2026-12-05T07:50:47Z"
+  },
+  {
    "id": "2026-12-04-diaria",
    "date": "2026-12-04",
    "edition": "diaria",
