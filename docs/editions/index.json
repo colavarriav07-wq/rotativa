@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-06-semanal",
+   "date": "2026-12-06",
+   "edition": "semanal",
+   "headline": "La semana en 10 historias: relevo en España, caso Nvidia, Ormuz y alarma por el cifrado",
+   "coverUrl": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/01/16/696a8bfcdc50b.jpeg",
+   "createdAt": "2026-12-06T07:50:13Z"
+  },
+  {
    "id": "2026-12-05-diaria",
    "date": "2026-12-05",
    "edition": "diaria",
