@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-07-diaria",
+   "date": "2026-12-07",
+   "edition": "diaria",
+   "headline": "Eisenkot forma Gobierno en Israel para relevar a Netanyahu y EE. UU. admite el fuego amigo del F-16",
+   "coverUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965850811879.jpg",
+   "createdAt": "2026-12-07T07:51:55Z"
+  },
+  {
    "id": "2026-12-06-semanal",
    "date": "2026-12-06",
    "edition": "semanal",
