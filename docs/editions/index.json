@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-08-diaria",
+   "date": "2026-12-08",
+   "edition": "diaria",
+   "headline": "La AfD busca hoy gobernar un estado alemán y Trump condiciona la ayuda a Ucrania al presupuesto",
+   "coverUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-Germany-AfD-WTK-02-zgfl/08int-Germany-AfD-WTK-02-zgfl-mediumSquareAt3X.jpg",
+   "createdAt": "2026-12-08T07:50:02Z"
+  },
+  {
    "id": "2026-12-07-diaria",
    "date": "2026-12-07",
    "edition": "diaria",
