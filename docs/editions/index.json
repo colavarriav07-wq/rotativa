@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-09-diaria",
+   "date": "2026-12-09",
+   "edition": "diaria",
+   "headline": "La AfD gobierna un estado alemán, la Fed prevé subir tipos hoy y los hutíes golpean Riad",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/512c/live/e65db8a0-f349-11f1-85b3-b3e77eab7443.jpg",
+   "createdAt": "2026-12-09T07:50:11Z"
+  },
+  {
    "id": "2026-12-08-diaria",
    "date": "2026-12-08",
    "edition": "diaria",
