@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-10-diaria",
+   "date": "2026-12-10",
+   "edition": "diaria",
+   "headline": "La Knesset vota si Eisenkot releva a Netanyahu y la Fed sube tipos pese a Trump",
+   "coverUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/e6bf1eea-75bc-4063-a077-7955c3805bc3_39385745.jpg?itok=R_XiU8Ju&v=1796888429",
+   "createdAt": "2026-12-10T07:51:01Z"
+  },
+  {
    "id": "2026-12-09-diaria",
    "date": "2026-12-09",
    "edition": "diaria",
