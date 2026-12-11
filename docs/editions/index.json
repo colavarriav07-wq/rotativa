@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-11-diaria",
+   "date": "2026-12-11",
+   "edition": "diaria",
+   "headline": "Eisenkot releva a Netanyahu en Israel y las bolsas se hunden por la inflación y los tipos de la Fed",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/8454/live/b49d3ad0-f4bf-11f1-a9b6-afcf85eebe9f.jpg",
+   "createdAt": "2026-12-11T07:51:03Z"
+  },
+  {
    "id": "2026-12-10-diaria",
    "date": "2026-12-10",
    "edition": "diaria",
