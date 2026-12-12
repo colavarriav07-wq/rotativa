@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-12-diaria",
+   "date": "2026-12-12",
+   "edition": "diaria",
+   "headline": "Puigdemont vuelve a Cataluña, Netanyahu planta cara a Eisenkot y el Brent cae casi un 8 %",
+   "coverUrl": "https://imagenes.elpais.com/resizer/v2/EGWZWMJEBZGJNNNWOIDEATJ2JM.jpg?auth=fbff85f79115d127b60ef6e79b9c56c6598a66e4ecacf4fb5abaa06577ef35ad",
+   "createdAt": "2026-12-12T07:50:47Z"
+  },
+  {
    "id": "2026-12-11-diaria",
    "date": "2026-12-11",
    "edition": "diaria",
