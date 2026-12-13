@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-13-semanal",
+   "date": "2026-12-13",
+   "edition": "semanal",
+   "headline": "Eisenkot releva a Netanyahu, la AfD gobierna un estado alemán y las bolsas sufren la inflación",
+   "coverUrl": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1e33aa4f383.r_d.3479-2518-0.jpeg",
+   "createdAt": "2026-12-13T07:50:37Z"
+  },
+  {
    "id": "2026-12-12-diaria",
    "date": "2026-12-12",
    "edition": "diaria",
