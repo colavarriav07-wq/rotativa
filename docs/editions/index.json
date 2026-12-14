@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-14-diaria",
+   "date": "2026-12-14",
+   "edition": "diaria",
+   "headline": "Terremoto en China con 61 muertos, G20 en Miami y Londres acusa a Rusia de un ciberataque",
+   "coverUrl": "https://static.eldiario.es/clip/5cec66e1-27a6-40d6-8df1-e14105cb8dee_16-9-discover-aspect-ratio_default_1157855.jpg",
+   "createdAt": "2026-12-14T07:50:59Z"
+  },
+  {
    "id": "2026-12-13-semanal",
    "date": "2026-12-13",
    "edition": "semanal",
