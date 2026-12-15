@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-15-diaria",
+   "date": "2026-12-15",
+   "edition": "diaria",
+   "headline": "Putin desafía al G20, Venezuela indulta a más de mil presos y el paro sube en Reino Unido",
+   "coverUrl": "https://cdn.prod.www.spiegel.de/images/90f81a8d-7a87-434f-89a2-531fb658d7db_w520_r2.08_fpx40.14_fpy49.99.jpg",
+   "createdAt": "2026-12-15T07:50:41Z"
+  },
+  {
    "id": "2026-12-14-diaria",
    "date": "2026-12-14",
    "edition": "diaria",
