@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-16-diaria",
+   "date": "2026-12-16",
+   "edition": "diaria",
+   "headline": "Trump cierra el G20 culpando a Zelenski; Nvidia se hunde y las bolsas caen",
+   "coverUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo730p-hmgj/15g20-live-promo730p-hmgj-mediumSquareAt3X.jpg",
+   "createdAt": "2026-12-16T07:50:38Z"
+  },
+  {
    "id": "2026-12-15-diaria",
    "date": "2026-12-15",
    "edition": "diaria",
