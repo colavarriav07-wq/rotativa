@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-17-diaria",
+   "date": "2026-12-17",
+   "edition": "diaria",
+   "headline": "Trump veta la ley Epstein, Burnham fija su plan a diez años y el Banco de Inglaterra decide tipos",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+   "createdAt": "2026-12-17T07:51:00Z"
+  },
+  {
    "id": "2026-12-16-diaria",
    "date": "2026-12-16",
    "edition": "diaria",
