@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-18-diaria",
+   "date": "2026-12-18",
+   "edition": "diaria",
+   "headline": "El Congreso anula el veto de Trump a los archivos Epstein y la Fiscalía Europea llega a Vox",
+   "coverUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7004x5253+188+0/resize/7004x5253!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F42%2F4fb7be46477bb21ac706578a0162%2Fgettyimages-2309664444.jpg",
+   "createdAt": "2026-12-18T07:50:53Z"
+  },
+  {
    "id": "2026-12-17-diaria",
    "date": "2026-12-17",
    "edition": "diaria",
