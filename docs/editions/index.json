@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-19-diaria",
+   "date": "2026-12-19",
+   "edition": "diaria",
+   "headline": "Mangione, condenado a 35 años; EE. UU. sopesa actuar en Cuba y Francia cierra su presupuesto",
+   "coverUrl": "https://static.eldiario.es/clip/77537437-efaa-447b-9810-dacff7e32abf_16-9-discover-aspect-ratio_default_1125893.jpg",
+   "createdAt": "2026-12-19T07:50:33Z"
+  },
+  {
    "id": "2026-12-18-diaria",
    "date": "2026-12-18",
    "edition": "diaria",
