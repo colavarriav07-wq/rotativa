@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-20-semanal",
+   "date": "2026-12-20",
+   "edition": "semanal",
+   "headline": "Eisenkot afronta la calle, Rusia golpea Crimea y el Congreso desafía a Trump",
+   "coverUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
+   "createdAt": "2026-12-20T07:59:17Z"
+  },
+  {
    "id": "2026-12-19-diaria",
    "date": "2026-12-19",
    "edition": "diaria",
