@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-21-diaria",
+   "date": "2026-12-21",
+   "edition": "diaria",
+   "headline": "Indulto a García Ortiz, el Senado de EE. UU. frena chips a China y el ébola amenaza Kinsasa",
+   "coverUrl": "https://images.ecestaticos.com/ccP-fb7qMwBUk8sGymt2RTj5Ff8=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F85e%2F7c9%2F9e3%2F85e7c99e3be2951a866241eda739e8c5.jpg",
+   "createdAt": "2026-12-21T07:50:24Z"
+  },
+  {
    "id": "2026-12-20-semanal",
    "date": "2026-12-20",
    "edition": "semanal",
