@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-22-diaria",
+   "date": "2026-12-22",
+   "edition": "diaria",
+   "headline": "Trump recibe a Eisenkot y el Congreso de EE. UU. frena los chips a China; hoy suena El Gordo",
+   "coverUrl": "https://www.israelhayom.com/wp-content/uploads/2026/09/AFP-1.jpg",
+   "createdAt": "2026-12-22T07:50:04Z"
+  },
+  {
    "id": "2026-12-21-diaria",
    "date": "2026-12-21",
    "edition": "diaria",
