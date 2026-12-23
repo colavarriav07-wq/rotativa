@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-23-diaria",
+   "date": "2026-12-23",
+   "edition": "diaria",
+   "headline": "Muere Clint Eastwood, se constituyen las Cortes y Trump descarta por ahora atacar Irán",
+   "coverUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980059891094.jpg",
+   "createdAt": "2026-12-23T07:50:25Z"
+  },
+  {
    "id": "2026-12-22-diaria",
    "date": "2026-12-22",
    "edition": "diaria",
