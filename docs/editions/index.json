@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-24-diaria",
+   "date": "2026-12-24",
+   "edition": "diaria",
+   "headline": "Tregua navideña en Ucrania, prórroga comercial EE. UU.-China y Trump sopesa ataques en Cuba",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+   "createdAt": "2026-12-24T07:50:24Z"
+  },
+  {
    "id": "2026-12-23-diaria",
    "date": "2026-12-23",
    "edition": "diaria",
