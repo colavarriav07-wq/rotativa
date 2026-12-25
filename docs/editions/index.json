@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-25-diaria",
+   "date": "2026-12-25",
+   "edition": "diaria",
+   "headline": "Tregua navideña en Ucrania, ley de chips de Trump y decisión sobre Cuba en semanas",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+   "createdAt": "2026-12-25T07:50:34Z"
+  },
+  {
    "id": "2026-12-24-diaria",
    "date": "2026-12-24",
    "edition": "diaria",
