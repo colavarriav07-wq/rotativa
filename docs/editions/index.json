@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-26-diaria",
+   "date": "2026-12-26",
+   "edition": "diaria",
+   "headline": "Rusia ataca Kiev al acabar la tregua y EE. UU. mueve un buque de guerra frente a Cuba",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "createdAt": "2026-12-26T07:50:11Z"
+  },
+  {
    "id": "2026-12-25-diaria",
    "date": "2026-12-25",
    "edition": "diaria",
