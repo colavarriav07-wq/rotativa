@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-27-semanal",
+   "date": "2026-12-27",
+   "edition": "semanal",
+   "headline": "La semana: EE. UU. aprieta a Cuba, Israel se rompe por dentro y China responde a la ley de chips",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
+   "createdAt": "2026-12-27T07:49:52Z"
+  },
+  {
    "id": "2026-12-26-diaria",
    "date": "2026-12-26",
    "edition": "diaria",
