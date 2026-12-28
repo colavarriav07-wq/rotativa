@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-28-diaria",
+   "date": "2026-12-28",
+   "edition": "diaria",
+   "headline": "EE. UU. ataca Cuba y el Rey abre las consultas para investir a Feijóo",
+   "coverUrl": "https://static.eldiario.es/clip/1a2b2e80-cafe-4341-8c8c-31f490a22104_16-9-discover-aspect-ratio_default_0_x807y253.jpg",
+   "createdAt": "2026-12-28T07:50:42Z"
+  },
+  {
    "id": "2026-12-27-semanal",
    "date": "2026-12-27",
    "edition": "semanal",
