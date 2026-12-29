@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-29-diaria",
+   "date": "2026-12-29",
+   "edition": "diaria",
+   "headline": "La ONU debate el ataque a Cuba y la UE evita condenarlo; Putin admite el misil en Finlandia",
+   "coverUrl": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32dfef2ebc2.r_d.6254-3413-0.jpeg",
+   "createdAt": "2026-12-29T07:50:05Z"
+  },
+  {
    "id": "2026-12-28-diaria",
    "date": "2026-12-28",
    "edition": "diaria",
