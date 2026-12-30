@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-30-diaria",
+   "date": "2026-12-30",
+   "edition": "diaria",
+   "headline": "Trump defiende el ataque a Cuba ante sus aliados y habla de «conversaciones» que La Habana niega",
+   "coverUrl": "https://static.eldiario.es/clip/e0393482-a65e-4606-a090-4c5becbc6eef_16-9-discover-aspect-ratio_default_1158842.jpg",
+   "createdAt": "2026-12-30T07:50:32Z"
+  },
+  {
    "id": "2026-12-29-diaria",
    "date": "2026-12-29",
    "edition": "diaria",
