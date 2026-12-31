@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-31-diaria",
+   "date": "2026-12-31",
+   "edition": "diaria",
+   "headline": "EE. UU. sopesa nuevos ataques a Irán y la CIA cuestiona el pretexto de Trump para bombardear Cuba",
+   "coverUrl": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b3211d89f02a.jpeg",
+   "createdAt": "2026-12-31T07:50:31Z"
+  },
+  {
    "id": "2026-12-30-diaria",
    "date": "2026-12-30",
    "edition": "diaria",
