@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2027-01-01-diaria",
+   "date": "2027-01-01",
+   "edition": "diaria",
+   "headline": "Trump espera que los Castro dejen Cuba y EE. UU. eleva al 35 % el arancel a los coches de Canadá",
+   "coverUrl": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+   "createdAt": "2027-01-01T07:50:56Z"
+  },
+  {
    "id": "2026-12-31-diaria",
    "date": "2026-12-31",
    "edition": "diaria",
