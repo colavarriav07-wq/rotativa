@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2027-01-02-diaria",
+   "date": "2027-01-02",
+   "edition": "diaria",
+   "headline": "EE. UU. e Israel reanudan los bombardeos sobre Irán y Teherán responde contra el Golfo",
+   "coverUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/02/17988747070939.jpg",
+   "createdAt": "2027-01-02T07:50:32Z"
+  },
+  {
    "id": "2027-01-01-diaria",
    "date": "2027-01-01",
    "edition": "diaria",
